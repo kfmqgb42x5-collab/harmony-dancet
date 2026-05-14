@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студия танцев «Гармония»</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== ШАПКА САЙТА ===== -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-decor">✧</span> 
+                Гармония
+                <span class="logo-decor">✧</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Главная</a></li>
+                    <li><a href="#directions" class="nav-link">Направления</a></li>
+                    <li><a href="#teachers" class="nav-link">Мастера</a></li>
+                    <li><a href="#schedule" class="nav-link">Расписание</a></li>
+                    <li><a href="#signup" class="nav-link">Запись</a></li>
+                </ul>
+            </nav>
+            <div class="header-phone">
+                <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== ГЛАВНЫЙ ЭКРАН ===== -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-badge">✧ Добро пожаловать в пространство танца ✧</div>
+                <h1 class="hero-title">Студия<br>«Гармония»</h1>
+                <p class="hero-subtitle">Где тело встречается с музыкой,<br>а душа обретает свободу</p>
+                <div class="hero-buttons">
+                    <a href="#signup" class="btn btn-primary">Записаться на пробное</a>
+                    <a href="#directions" class="btn btn-outline">Выбрать направление</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">лет опыта</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">учеников</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">направления</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <span>Откройте мир танца</span>
+                <div class="scroll-icon">↓</div>
+            </div>
+        </section>
+
+        <!-- ===== РАЗДЕЛ "НАПРАВЛЕНИЯ" С ВКЛАДКАМИ ===== -->
+        <section id="directions" class="section section-beige">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Найдите свой стиль</span>
+                    <h2 class="section-title">Направления обучения</h2>
+                    <div class="section-divider">
+                        <span class="divider-line"></span>
+                        <span class="divider-icon">✧</span>
+                        <span class="divider-line"></span>
+                    </div>
+                    <p class="section-description">Выберите направление, которое отзывается именно вам</p>
+                </div>
+
+                <!-- Вкладки направлений -->
+                <div class="tabs-container">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="tab-hiphop">Хип-хоп</button>
+                        <button class="tab-btn" data-tab="tab-jazzfunk">Jazz Funk</button>
+                        <button class="tab-btn" data-tab="tab-contemp">Контемпорари</button>
+                    </div>
+
+                    <!-- Содержимое вкладки Хип-хоп -->
+                    <div class="tab-content active" id="tab-hiphop">
+                        <div class="direction-detail">
+                            <div class="direction-image">
+                                <img src="img/hiphop.jpg" alt="Хип-хоп">
+                            </div>
+                            <div class="direction-info">
+                                <h3>Хип-хоп</h3>
+                                <p>Энергичный и динамичный уличный стиль, который зародился в культуре хип-хопа и стал одним из самых популярных танцевальных направлений в мире. Это не просто танец — это способ самовыражения, свобода движения и ритма.</p>
+                                <ul class="direction-features">
+                                    <li>Развивает чувство ритма и координацию</li>
+                                    <li>Формирует уверенность в себе</li>
+                                    <li>Подходит для любого возраста и уровня подготовки</li>
+                                    <li>Участие в баттлах и фестивалях</li>
+                                </ul>
+                                <p><strong>Преподаватель:</strong> Сотникова Александра Евгеньевна</p>
+                                <a href="#signup" class="direction-link">Записаться на пробное занятие →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Содержимое вкладки Jazz Funk -->
+                    <div class="tab-content" id="tab-jazzfunk">
+                        <div class="direction-detail">
+                            <div class="direction-image">
+                                <img src="img/jazzfunk.jpg" alt="Jazz Funk">
+                            </div>
+                            <div class="direction-info">
+                                <h3>Jazz Funk</h3>
+                                <p>Яркий, женственный и экспрессивный стиль, который сочетает в себе элементы джаза, хип-хопа, вакинга и вога. Jazz Funk — это про уверенность, харизму и умение подать себя.</p>
+                                <ul class="direction-features">
+                                    <li>Раскрепощает и развивает женственность</li>
+                                    <li>Учит работать с эмоциями и подачей</li>
+                                    <li>Помогает почувствовать своё тело</li>
+                                    <li>Подходит для выступлений и съёмок</li>
+                                </ul>
+                                <p><strong>Преподаватель:</strong> Фролова Мария Сергеевна</p>
+                                <a href="#signup" class="direction-link">Записаться на пробное занятие →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Содержимое вкладки Контемпорари -->
+                    <div class="tab-content" id="tab-contemp">
+                        <div class="direction-detail">
+                            <div class="direction-image">
+                                <img src="img/contemp.jpg" alt="Контемпорари">
+                            </div>
+                            <div class="direction-info">
+                                <h3>Контемпорари</h3>
+                                <p>Современный танец, основанный на естественных движениях тела и работе с дыханием. Контемпорари — это философия движения, способ рассказать историю без слов, выразить глубокие эмоции через пластику.</p>
+                                <ul class="direction-features">
+                                    <li>Развивает гибкость и осознанность тела</li>
+                                    <li>Учит слушать себя и музыку</li>
+                                    <li>Помогает снять телесные зажимы</li>
+                                    <li>Подходит для любого уровня подготовки</li>
+                                </ul>
+                                <p><strong>Преподаватель:</strong> Кострова Анна Дмитриевна</p>
+                                <a href="#signup" class="direction-link">Записаться на пробное занятие →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== РАЗДЕЛ "МАСТЕРА" С ВКЛАДКАМИ ===== -->
+        <section id="teachers" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Познакомьтесь с командой</span>
+                    <h2 class="section-title">Наши мастера</h2>
+                    <div class="section-divider">
+                        <span class="divider-line"></span>
+                        <span class="divider-icon">✧</span>
+                        <span class="divider-line"></span>
+                    </div>
+                    <p class="section-description">Профессионалы, которые вдохновляют и ведут к результату</p>
+                </div>
+
+                <!-- Вкладки преподавателей -->
+                <div class="tabs-container">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="tab-sotnikova">Сотникова А.Е.</button>
+                        <button class="tab-btn" data-tab="tab-frolova">Фролова М.С.</button>
+                        <button class="tab-btn" data-tab="tab-kostrova">Кострова А.Д.</button>
+                    </div>
+
+                    <!-- Сотникова Александра Евгеньевна -->
+                    <div class="tab-content active" id="tab-sotnikova">
+                        <div class="teacher-detail">
+                            <div class="teacher-image">
+                                <img src="img/teacher1.jpg" alt="Сотникова Александра Евгеньевна">
+                            </div>
+                            <div class="teacher-info">
+                                <h3>Сотникова Александра Евгеньевна</h3>
+                                <span class="teacher-specialty">Хип-хоп</span>
+                                <p class="teacher-description">Александра — действующая танцовщица и хореограф с 10-летним опытом. Её энергия заражает, а методика преподавания позволяет быстро освоить даже сложные элементы.</p>
+                                <ul class="teacher-achievements">
+                                    <li>Участница международных хип-хоп фестивалей</li>
+                                    <li>Финалистка Hip-Hop International 2023</li>
+                                    <li>Судья городских танцевальных баттлов</li>
+                                    <li>Автор собственной методики для начинающих</li>
+                                    <li>Регулярно посещает мастер-классы в Европе</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Фролова Мария Сергеевна -->
+                    <div class="tab-content" id="tab-frolova">
+                        <div class="teacher-detail">
+                            <div class="teacher-image">
+                                <img src="img/teacher2.jpg" alt="Фролова Мария Сергеевна">
+                            </div>
+                            <div class="teacher-info">
+                                <h3>Фролова Мария Сергеевна</h3>
+                                <span class="teacher-specialty">Jazz Funk</span>
+                                <p class="teacher-description">Мария — хореограф-постановщик. Её классы — это всегда праздник, заряд уверенности и море позитивных эмоций.</p>
+                                <ul class="teacher-achievements">
+                                    <li>Хореограф-постановщик музыкальных клипов</li>
+                                    <li>Опыт преподавания более 10 лет</li>
+                                    <li>Участница телевизионных танцевальных проектов</li>
+                                    <li>Специалист по женской пластике и подаче</li>
+                                    <li>Организатор ежегодных танцевальных лагерей</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Кострова Анна Дмитриевна -->
+                    <div class="tab-content" id="tab-kostrova">
+                        <div class="teacher-detail">
+                            <div class="teacher-image">
+                                <img src="img/teacher3.jpg" alt="Кострова Анна Дмитриевна">
+                            </div>
+                            <div class="teacher-info">
+                                <h3>Кострова Анна Дмитриевна</h3>
+                                <span class="teacher-specialty">Контемпорари</span>
+                                <p class="teacher-description">Анна — выпускница школы современной хореографии, практикующий психолог. Она помогает ученикам не только освоить технику, но и раскрыть свой внутренний мир через танец.</p>
+                                <ul class="teacher-achievements">
+                                    <li>Высшее хореографическое образование</li>
+                                    <li>Специалист по работе с телом и дыханием</li>
+                                    <li>Участница перформансов и арт-проектов</li>
+                                    <li>Автор курса «Танец как терапия»</li>
+                                    <li>Лауреат конкурса современной хореографии</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== РАЗДЕЛ "РАСПИСАНИЕ" С ВКЛАДКАМИ ===== -->
+        <section id="schedule" class="section section-beige">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Планируйте время</span>
+                    <h2 class="section-title">Расписание занятий</h2>
+                    <div class="section-divider">
+                        <span class="divider-line"></span>
+                        <span class="divider-icon">✧</span>
+                        <span class="divider-line"></span>
+                    </div>
+                    <p class="section-description">Выберите удобный день и время для занятий</p>
+                </div>
+
+                <!-- Вкладки дней недели -->
+                <div class="tabs-container">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="tab-monday">Понедельник</button>
+                        <button class="tab-btn" data-tab="tab-wednesday">Среда</button>
+                        <button class="tab-btn" data-tab="tab-friday">Пятница</button>
+                        <button class="tab-btn" data-tab="tab-saturday">Суббота</button>
+                    </div>
+
+                    <!-- Понедельник -->
+                    <div class="tab-content active" id="tab-monday">
+                        <div class="schedule-wrapper">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th>Время</th>
+                                        <th>Направление</th>
+                                        <th>Преподаватель</th>
+                                        <th>Уровень</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>16:00 – 17:30</td>
+                                        <td>Хип-хоп</td>
+                                        <td>Сотникова А.Е.</td>
+                                        <td>Начинающие</td>
+                                    </tr>
+                                    <tr>
+                                        <td>18:00 – 19:30</td>
+                                        <td>Jazz Funk</td>
+                                        <td>Фролова М.С.</td>
+                                        <td>Все уровни</td>
+                                    </tr>
+                                    <tr>
+                                        <td>20:00 – 21:30</td>
+                                        <td>Контемпорари</td>
+                                        <td>Кострова А.Д.</td>
+                                        <td>Продолжающие</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Среда -->
+                    <div class="tab-content" id="tab-wednesday">
+                        <div class="schedule-wrapper">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th>Время</th>
+                                        <th>Направление</th>
+                                        <th>Преподаватель</th>
+                                        <th>Уровень</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>16:00 – 17:30</td>
+                                        <td>Хип-хоп</td>
+                                        <td>Сотникова А.Е.</td>
+                                        <td>Продолжающие</td>
+                                    </tr>
+                                    <tr>
+                                        <td>18:00 – 19:30</td>
+                                        <td>Jazz Funk</td>
+                                        <td>Фролова М.С.</td>
+                                        <td>Все уровни</td>
+                                    </tr>
+                                    <tr>
+                                        <td>20:00 – 21:30</td>
+                                        <td>Контемпорари</td>
+                                        <td>Кострова А.Д.</td>
+                                        <td>Начинающие</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Пятница -->
+                    <div class="tab-content" id="tab-friday">
+                        <div class="schedule-wrapper">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th>Время</th>
+                                        <th>Направление</th>
+                                        <th>Преподаватель</th>
+                                        <th>Уровень</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>16:00 – 17:30</td>
+                                        <td>Хип-хоп</td>
+                                        <td>Сотникова А.Е.</td>
+                                        <td>Начинающие</td>
+                                    </tr>
+                                    <tr>
+                                        <td>18:00 – 19:30</td>
+                                        <td>Jazz Funk</td>
+                                        <td>Фролова М.С.</td>
+                                        <td>Продолжающие</td>
+                                    </tr>
+                                    <tr>
+                                        <td>20:00 – 21:30</td>
+                                        <td>Контемпорари</td>
+                                        <td>Кострова А.Д.</td>
+                                        <td>Все уровни</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Суббота -->
+                    <div class="tab-content" id="tab-saturday">
+                        <div class="schedule-wrapper">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th>Время</th>
+                                        <th>Направление</th>
+                                        <th>Преподаватель</th>
+                                        <th>Уровень</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>11:00 – 12:30</td>
+                                        <td>Хип-хоп</td>
+                                        <td>Сотникова А.Е.</td>
+                                        <td>Все уровни</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13:00 – 14:30</td>
+                                        <td>Jazz Funk</td>
+                                        <td>Фролова М.С.</td>
+                                        <td>Начинающие</td>
+                                    </tr>
+                                    <tr>
+                                        <td>15:00 – 16:30</td>
+                                        <td>Контемпорари</td>
+                                        <td>Кострова А.Д.</td>
+                                        <td>Все уровни</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <p class="schedule-note">* Группа «Начинающие» — для тех, кто делает первые шаги. «Продолжающие» — для тех, кто уже владеет базой. «Все уровни» — смешанная группа.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== РАЗДЕЛ "ЗАПИСЬ" ===== -->
+        <section id="signup" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Начните свой путь</span>
+                    <h2 class="section-title">Запись на пробное занятие</h2>
+                    <div class="section-divider">
+                        <span class="divider-line"></span>
+                        <span class="divider-icon">✧</span>
+                        <span class="divider-line"></span>
+                    </div>
+                    <p class="section-description">Оставьте заявку, и мы подберём для вас удобное время</p>
+                </div>
+
+                <div class="signup-grid">
+                    <div class="signup-form">
+                        <form id="trialForm">
+                            <div class="form-group">
+                                <label for="name">Ваше имя</label>
+                                <input type="text" id="name" placeholder="Анна" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Номер телефона</label>
+                                <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="direction">Выберите направление</label>
+                                <select id="direction" required>
+                                    <option value="">-- Выберите направление --</option>
+                                    <option value="hiphop">Хип-хоп (Сотникова А.Е.)</option>
+                                    <option value="jazzfunk">Jazz Funk (Фролова М.С.)</option>
+                                    <option value="contemp">Контемпорари (Кострова А.Д.)</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+                            <div id="formMessage" class="form-message"></div>
+                        </form>
+                    </div>
+
+                    <div class="signup-contacts">
+                        <h3>Контакты студии</h3>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">г. Москва, ул. Танцевальная, д. 15<br>2 минуты от м. Цветной бульвар</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+7 (999) 123-45-67<br>ежедневно с 10:00 до 22:00</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span class="contact-text">info@harmony-dance.ru</span>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="social-link">VK</a>
+                            <a href="#" class="social-link">TG</a>
+                            <a href="#" class="social-link">IG</a>
+                        </div>
+                        <p style="margin-top: 30px; opacity: 0.8; font-size: 14px; font-style: italic;">Первое пробное занятие — бесплатно!<br>Приходите в удобной одежде и с хорошим настроением.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>✧ © 2026 Студия танцев «Гармония». Все права защищены. ✧</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
